@@ -2,6 +2,7 @@
 
 A finger-drawing app for working through bugs, code and system designs. It has Apple Notes' brushes and a canvas
 with room in every direction, on a jailbroken iPad Air 2 running iPadOS 15.
+Apple notes has the right brushes, but its drawings don't extend in every direction the way Excalidraw's canvas does. Sketch combines the two.
 
 ![A job queue diagram drawn in Sketch, with Apple's tool picker below it](docs/images/canvas.png)
 
@@ -28,6 +29,7 @@ After the iPad reboots, run the jailbreak again before opening Sketch. Sketches 
 `/var/mobile/Documents/Sketch` and survive updates and uninstalling.
 
 ---
+
 
 # How it was built
 
