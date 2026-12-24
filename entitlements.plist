@@ -5,4 +5,21 @@
 	<key>platform-application</key><true/>
 	<key>com.apple.private.security.no-container</key><true/>
 	<key>com.apple.private.security.no-sandbox</key><true/>
+	<!-- PencilKit renders with Metal; without these the system denies access to the GPU. -->
+	<key>com.apple.security.iokit-user-client-class</key><array>
+		<string>AGXDevice</string>
+		<string>AGXDeviceUserClient</string>
+		<string>AGXCommandQueue</string>
+		<string>AGXSharedUserClient</string>
+		<string>IOAccelContext</string>
+		<string>IOAccelContext2</string>
+		<string>IOAccelDevice</string>
+		<string>IOAccelDevice2</string>
+		<string>IOAccelSharedUserClient</string>
+		<string>IOAccelSharedUserClient2</string>
+		<string>IOAccelSubmitter2</string>
+		<string>IOSurfaceRootUserClient</string>
+		<string>IOMobileFramebufferUserClient</string>
+		<string>IOSurfaceAcceleratorClient</string>
+	</array>
 </dict></plist>

@@ -1,6 +1,6 @@
 Package: com.chrisdvkta.sketch
 Name: Sketch
-Version: 0.1.0
+Version: 0.1.1
 Architecture: iphoneos-arm
 Description: Finger drawing on a very large canvas, with Apple's own brushes.
 Maintainer: chrisdvkta
